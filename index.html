@@ -1,170 +1,149 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Professional Portfolio</title>
-    <link rel="stylesheet" href="styles/styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Djiatsa Dunamis · Flutter and full-stack developer</title>
+<meta name="claude:search" content="A dark, visual portfolio website for a Flutter and full-stack developer, with a glowing amber hero phone cycling through real booking app screens, a scroll story of the Braidsbook app, an augmented reality app gallery, animated backend figures, services, about and contact. Similar to a product launch landing page.">
+<meta name="description" content="Flutter and full-stack developer. Mobile apps for iOS and Android and the backends behind them. Braidsbook, Heritage Lens and more.">
+<meta property="og:title" content="Djiatsa Dunamis · Flutter and full-stack developer">
+<meta property="og:description" content="Mobile apps for iOS and Android, and the backends behind them.">
+<meta name="theme-color" content="#0b0a10">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/main.css">
 </head>
 <body>
-    <header>
-        <span>DJIATSA DUNAMIS</span>
-        <h5 data-target="hero">Home</h5>
-        <h5 data-target="about">About</h5>
-        <h5 data-target="projects">Projects</h5>
-        <h5 data-target="blog">Blog</h5>
-        <h5 data-target="contact">Contact</h5>
-        <div class="toggler">
-            <!-- To toggle between light and dark mode -->
-        </div>
-    </header>
-    <main>
-        <section id="hero" class="hero">
-            <!-- Section for the hero page -->
-            <div class="avatar">
-                <img src="assets/profile.jpg" alt="">
-            </div>
-            <div class="info">
-                <p>Hello, I'm <span>Djiatsa Dunamis</span>, a passionate <span>Software Engineer</span> specializing in creating
-                intuitive high-performance applications.</p>
-                <p>With a strong background in <span>Java, Flutter, Python and Javascript,</span> I thrive on turning complex challenges
-                into elegant user-friendly solutions.</p>
-                <p>My work blends technical expertise with a keen eye for design, crafting experiences that not only function flawlessly
-                but also stand out visually.</p>
-                <p>Let's build something great together.</p>
-            </div>
-        </section>
-        <section id="about" class="about">
-            <div class="about-container">
-                <h2>About Me</h2>
-                <p>
-                    Hello! I'm <span class="name">Djiatsa Dunamis</span>, a dedicated <span class="profession">Software Engineer</span> with a passion for developing innovative and efficient software solutions. Here are some of my skills and experience levels in various programming languages:
-                </p>
-                <div class="skill-container">
-                    <!-- Existing skill cards -->
-                    <div class="skill-card" data-skill="Java" data-percentage="85">
-                        <div class="skill-circle">
-                            <svg>
-                                <circle class="background" cx="50" cy="50" r="45"></circle>
-                                <circle class="progress" cx="50" cy="50" r="45"></circle>
-                            </svg>
-                            <div class="percentage">85%</div>
-                        </div>
-                        <h3>Java</h3>
-                        <p>Experienced in Java, focusing on enterprise applications and backend development.</p>
-                    </div>
-                    <div class="skill-card" data-skill="Flutter" data-percentage="75">
-                        <div class="skill-circle">
-                            <svg>
-                                <circle class="background" cx="50" cy="50" r="45"></circle>
-                                <circle class="progress" cx="50" cy="50" r="45"></circle>
-                            </svg>
-                            <div class="percentage">75%</div>
-                        </div>
-                        <h3>Flutter</h3>
-                        <p>Proficient in building cross-platform mobile applications with Flutter.</p>
-                    </div>
-                    <div class="skill-card" data-skill="Python" data-percentage="90">
-                        <div class="skill-circle">
-                            <svg>
-                                <circle class="background" cx="50" cy="50" r="45"></circle>
-                                <circle class="progress" cx="50" cy="50" r="45"></circle>
-                            </svg>
-                            <div class="percentage">90%</div>
-                        </div>
-                        <h3>Python</h3>
-                        <p>Strong experience with Python, particularly in data analysis and machine learning.</p>
-                    </div>
-                    <div class="skill-card" data-skill="JavaScript" data-percentage="80">
-                        <div class="skill-circle">
-                            <svg>
-                                <circle class="background" cx="50" cy="50" r="45"></circle>
-                                <circle class="progress" cx="50" cy="50" r="45"></circle>
-                            </svg>
-                            <div class="percentage">80%</div>
-                        </div>
-                        <h3>JavaScript</h3>
-                        <p>Experienced in JavaScript for web development and creating dynamic user interfaces.</p>
-                    </div>
-                    <!-- New skill card for C++ -->
-                    <div class="skill-card" data-skill="C++" data-percentage="55">
-                        <div class="skill-circle">
-                            <svg>
-                                <circle class="background" cx="50" cy="50" r="45"></circle>
-                                <circle class="progress" cx="50" cy="50" r="45"></circle>
-                            </svg>
-                            <div class="percentage">55%</div>
-                        </div>
-                        <h3>C++</h3>
-                        <p>Intermediate experience with C++, focusing on performance optimization and system programming.</p>
-                    </div>
-                </div>
-            </div>
-        </section>                
-        <section id="projects" class="projects">
-            <div class="projects-container">
-                <h2>Projects</h2>
-                <div class="project-card">
-                    <h3>Portfolio</h3>
-                    <p>A personal portfolio website using Html Css and JavaScript, to reach out to possible employers.</p>
-                    <a href="https://github.com/Strife-cyber/Portfolio/" class="project-link">Learn More</a>
-                </div>
-                <div class="project-card"></div>
-                    <h3>Note Taker</h3>
-                    <p>A simple note taking app using flutter and sembast as database, to ease the note taking process.</p>
-                    <a href="https://github.com/Strife-cyber/Note-Taker/" class="project-link">Learn More</a>
-                </div>
-                <!-- Add more project cards as needed -->
-            </div>
-        </section>        
-        <section id="blog" class="blog"></section>
-        <section id="contact" class="contact">
-            <div class="contact-container">
-                <div class="contact-form">
-                    <h2>Contact Me</h2>
-                    <form action="#" method="post">
-                        <label for="name">Name:</label>
-                        <input type="text" id="name" name="name" required>
-        
-                        <label for="email">Email:</label>
-                        <input type="email" id="email" name="email" required>
-        
-                        <label for="message">Message:</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-        
-                        <button type="submit">Send Message</button>
-                    </form>
-                </div>
-                <div class="contact-details">
-                    <h2>Contact Details</h2>
-                    <p>Email: <a href="https://dunamisjunior15@gmail.com">dunamisjunior15@gmail.com</a></p>
-                    <p>Phone: +237 681 811 825</p>
-                    <div class="social-media">
-                        <a href="https://x.com/DunamisJun66166" target="_blank">Twitter</a>
-                        <a href="https://www.linkedin.com/in/dunamis-junior-26b6232bb/" target="_blank">LinkedIn</a>
-                        <a href="https://github.com/Strife-cyber/" target="_blank">GitHub</a>
-                    </div>
-                </div>
-            </div>
-        </section>        
-    </main>
-    <footer>
-        <div class="images">
-            <a href="https://www.linkedin.com/in/dunamis-junior-26b6232bb/">
-                <img src="assets/images/1.png" alt="">
-            </a>
-            <a href="https://google.com">
-                <img src="assets/images/2.png" alt="">
-            </a>
-            <a href="https://github.com/Strife-cyber/">
-                <img src="assets/images/4.png" alt="">
-            </a>
-            <a href="https://x.com/DunamisJun66166">
-                <img src="assets/images/5.jpg" alt="">
-            </a>
-        </div>
-        <p>All rights reserved. Djiatsa Dunamis Junior</p>
-    </footer>
-    <script src="script.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><nav aria-label="Main">
+  <a class="logo" href="index.html">Dunamis</a>
+  <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+  <div class="links" id="links">
+    <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a>
+    <a class="btn" href="#contact">Hire me</a>
+  </div>
+</nav></div></header>
+
+<main id="main">
+<div class="hero">
+  <div class="glow"></div>
+  <div class="wrap" style="position:relative">
+    <h1 class="rv">Apps that <em>ship</em>, from screen to server.</h1>
+    <p class="rv">Flutter and full-stack developer. iOS, Android and the backend, from one person.</p>
+    <div class="row rv"><a class="btn" href="braidsbook.html">See Braidsbook</a><a class="btn line" href="#contact">Start a project</a></div>
+  </div>
+  <div class="showcase" aria-label="Braidsbook app screens">
+    <div class="ph side l"><div class="scr"><img src="assets/img/bb-map.webp" alt="Braidsbook map of stylists in Montreal"></div></div>
+    <div class="ph main fade" data-cycle="2600"><div class="scr">
+      <img class="on" src="assets/img/bb-home.webp" alt="Braidsbook home screen with upcoming bookings">
+      <img src="assets/img/bb-catalogue.webp" alt="Braidsbook stylist catalogue with prices" loading="lazy">
+      <img src="assets/img/bb-stylist.webp" alt="Braidsbook stylist profile" loading="lazy">
+      <img src="assets/img/bb-requests.webp" alt="Braidsbook booking requests for a stylist" loading="lazy">
+      <img src="assets/img/bb-shop.webp" alt="Braidsbook shop of hairstyles" loading="lazy">
+    </div></div>
+    <div class="ph side r"><div class="scr"><img src="assets/img/bb-salon.webp" alt="Braidsbook salon dashboard"></div></div>
+    <div class="pill a"><i></i>Booking confirmed</div>
+    <div class="pill b amb"><i></i>Box braids · C$160</div>
+  </div>
+  <div class="stack-strip" aria-label="Tools I use"><div>
+    <span>Flutter</span><span>Dart</span><span>NestJS</span><span>Spring Boot</span><span>Kotlin</span><span>PostgreSQL</span><span>PostGIS</span><span>Go</span><span>Vuforia AR</span><span>Firebase</span>
+    <span aria-hidden="true">Flutter</span><span aria-hidden="true">Dart</span><span aria-hidden="true">NestJS</span><span aria-hidden="true">Spring Boot</span><span aria-hidden="true">Kotlin</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">PostGIS</span><span aria-hidden="true">Go</span><span aria-hidden="true">Vuforia AR</span><span aria-hidden="true">Firebase</span>
+  </div></div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="rv"><span class="kicker">Case study · Braidsbook for L.SAHA Technologies</span><h2>A braiding marketplace on both stores.</h2></div>
+    <div class="story">
+      <div class="sticky"><div class="ph fade" id="story-phone"><div class="scr">
+        <img class="on" src="assets/img/bb-map.webp" alt="Map of stylists near you">
+        <img src="assets/img/bb-stylist.webp" alt="Stylist profile with prices and reviews" loading="lazy">
+        <img src="assets/img/bb-requests.webp" alt="Stylist booking requests" loading="lazy">
+        <img src="assets/img/bb-salon.webp" alt="Salon dashboard" loading="lazy">
+      </div></div></div>
+      <div class="steps">
+        <div class="st act"><span class="tag">For clients</span><h3>Find a braider near you.</h3><p>A map of stylists and salons, filtered by style and day.</p></div>
+        <div class="st"><span class="tag">Profiles</span><h3>Prices, reviews, free slots.</h3><p>Every stylist shows services and ratings before you book.</p></div>
+        <div class="st"><span class="tag">For stylists</span><h3>Requests at a glance.</h3><p>Accept, plan and track every booking from one screen.</p></div>
+        <div class="st"><span class="tag">For salons</span><h3>Run the whole salon.</h3><p>Today's revenue, the team and statistics, live.</p><a class="more" href="braidsbook.html">Read the case study</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper">
+  <div class="wrap" style="text-align:center">
+    <div class="rv"><span class="kicker">Heritage Lens · Flutter + AR</span><h2>Artifacts you can turn in your hand.</h2><p class="lede" style="margin:0 auto">3D previews and AR on a printed logo, on my own Flutter plugin over native Vuforia.</p></div>
+    <div class="gal" data-tilt>
+      <div class="ph light rv"><div class="scr"><img src="assets/img/hl-login.webp" alt="Heritage Lens sign-in" loading="lazy"></div></div>
+      <div class="ph light rv"><div class="scr"><img src="assets/img/hl-discover.webp" alt="Heritage Lens artifact catalogue" loading="lazy"></div></div>
+      <div class="ph light rv"><div class="scr"><img src="assets/img/hl-details.webp" alt="Heritage Lens artifact details" loading="lazy"></div></div>
+      <div class="ph light rv"><div class="scr"><img src="assets/img/hl-ar_instructions.webp" alt="Heritage Lens AR instructions" loading="lazy"></div></div>
+    </div>
+    <a class="more" href="heritage-lens.html">See Heritage Lens</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="rv"><span class="kicker">Backend work</span><h2>Data that survives the move.</h2></div>
+    <div class="data">
+      <div class="box rv"><h3>OpenSchool</h3><p>University platform rebuilt in Kotlin and Spring</p>
+        <div class="prog"><i></i></div>
+        <div class="num" data-to="1.4" data-dec="1" data-suffix="M">0</div><p>million legacy rows migrated with a Go engine</p></div>
+      <div class="box rv"><h3>19 schemas</h3><p>PostgreSQL design for the same platform</p>
+        <div class="grid19" data-cells="19"></div>
+        <h3 style="margin-top:20px">Global Sim Group ERP</h3><p>Sole backend and database author, in production</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><h2>What I build</h2></div>
+    <div class="svc rv">
+      <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="11" y="3" width="18" height="34" rx="5"/><path d="M18 31h4"/></svg><h3>Mobile apps</h3><p>Flutter for iOS and Android, to the stores.</p></div>
+      <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="8" width="30" height="28" rx="6"/><path d="M5 16h30M13 4v8M27 4v8M13 24h5"/></svg><h3>Booking systems</h3><p>Calendars, teams, reminders.</p></div>
+      <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14 11 5 20l9 9M26 11l9 9-9 9M23 7l-6 26"/></svg><h3>APIs and data</h3><p>NestJS, Spring Boot, PostgreSQL.</p></div>
+      <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 35 12v16L20 36 5 28V12z"/><path d="M5 12l15 8 15-8M20 20v16"/></svg><h3>3D and AR</h3><p>Native AR inside Flutter apps.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="portrait rv">Your photo goes here<br>(assets/img/me.webp)</div>
+    <div class="rv">
+      <span class="kicker">About</span>
+      <h2>Designer first, then engineer.</h2>
+      <p class="lede">I'm Djiatsa Dunamis, an engineering student at Institut UCAC-ICAM in Douala, Cameroon. I started in design and frontend, and now build the whole product: screens, APIs and data.</p>
+      <div class="facts">
+        <div><b>Since 2025</b><span>Freelance on Braidsbook</span></div>
+        <div><b>EN + FR</b><span>Work in both languages</span></div>
+        <div><b>UTC+1</b><span>Close to European hours</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta" id="contact">
+  <div class="glow"></div>
+  <div class="wrap" style="position:relative">
+    <h2 class="rv">Let's build yours.</h2>
+    <p class="lede rv" style="margin:0 auto">English or French. Remote, anywhere.</p>
+    <div class="row rv">
+      <a class="btn" data-email href="#contact">Email me</a>
+      <button class="btn line" data-copy type="button">Copy email</button>
+      <a class="btn line" href="https://www.linkedin.com/in/dunamis-junior-26b6232bb/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn line" href="https://github.com/Strife-cyber" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <span class="copied" aria-live="polite"></span>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap"><span>© <span data-year>2026</span> Djiatsa Dunamis · Douala, Cameroon</span><span><a href="braidsbook.html">Braidsbook</a> · <a href="heritage-lens.html">Heritage Lens</a></span></div></footer>
+<script src="scripts/main.js"></script>
 </body>
 </html>
