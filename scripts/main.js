@@ -1,7 +1,7 @@
 /* Spotlight portfolio: shared behaviour for every page */
 
 // Set your work email here. Until it is set, the contact button says so.
-const EMAIL = '';
+const EMAIL = 'dunamisjunior15@gmail.com';
 
 {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
