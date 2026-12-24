@@ -16,7 +16,7 @@ Shared files: `styles/main.css`, `scripts/main.js`, images in `assets/img/`.
 ## Before you deploy
 
 1. Put your work email in `scripts/main.js` (`const EMAIL = ''`).
-2. Add a photo as `assets/img/me.webp` and swap it into the `.portrait` block in `index.html`.
+2. The About photo is `assets/img/me.webp`, taken from the CV.
 3. Fill the dashed placeholders: a Braidsbook usage number and an AR demo video.
 
 ## Run it locally
